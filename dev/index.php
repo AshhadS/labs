@@ -1061,7 +1061,7 @@
             <article class="project" data-category="ai">
               <div class="project-top">
                 <span class="project-type">Machine Learning</span>
-                <a class="project-link" href="https://github.com/AshhadS/stock_agent" target="_blank" rel="noreferrer">GitHub</a>
+                <a class="project-link" href="https://github.com/AshhadS/machine_learning_nids" target="_blank" rel="noreferrer">GitHub</a>
               </div>
               <h3>Network Traffic Intrusion Detection</h3>
               <p>I built a machine learning model training project using Python, scikit-learn, pandas, Streamlit, and visualization tools.</p>
@@ -1213,8 +1213,8 @@
           </div>
           <div class="education-grid">
             <article class="education-card">
-              <h3>BSc Computer Science - 2026</h3>
-              <p>University of London Metropolitan (Reading).</p>
+              <h3>BSc (Hons) Computer Science - 2026</h3>
+              <p>London Metropolitan University, First Class Honours.</p>
             </article>
             <article class="education-card">
               <h3>British Computer Society - HEQ</h3>
